@@ -27,6 +27,18 @@ claude-for-legal은 요청된 SHA에 고정했다. knowledge-work-plugins는 요
 | `upstream/claude-for-legal/legal-clinic/skills/memo/SKILL.md` | `legal-clinic/skills/memo/SKILL.md` |
 | `upstream/claude-for-legal/regulatory-legal/skills/reg-feed-watcher/SKILL.md` | `regulatory-legal/skills/reg-feed-watcher/SKILL.md` |
 | `upstream/claude-for-legal/regulatory-legal/skills/reg-feed-watcher/references/source-catalog.md` | 같은 경로의 `references/source-catalog.md` |
+| `upstream/claude-for-legal/corporate-legal/skills/board-minutes/SKILL.md` | `corporate-legal/skills/board-minutes/SKILL.md` |
+| `upstream/claude-for-legal/corporate-legal/skills/written-consent/SKILL.md` | `corporate-legal/skills/written-consent/SKILL.md` |
+| `upstream/claude-for-legal/corporate-legal/skills/entity-compliance/SKILL.md` | `corporate-legal/skills/entity-compliance/SKILL.md` |
+| `upstream/claude-for-legal/commercial-legal/skills/review/SKILL.md` | `commercial-legal/skills/review/SKILL.md` |
+| `upstream/claude-for-legal/commercial-legal/skills/saas-msa-review/SKILL.md` | `commercial-legal/skills/saas-msa-review/SKILL.md` |
+| `upstream/claude-for-legal/commercial-legal/skills/vendor-agreement-review/SKILL.md` | `commercial-legal/skills/vendor-agreement-review/SKILL.md` |
+| `upstream/claude-for-legal/commercial-legal/skills/nda-review/SKILL.md` | `commercial-legal/skills/nda-review/SKILL.md` |
+| `upstream/claude-for-legal/employment-legal/skills/hiring-review/SKILL.md` | `employment-legal/skills/hiring-review/SKILL.md` |
+| `upstream/claude-for-legal/employment-legal/skills/termination-review/SKILL.md` | `employment-legal/skills/termination-review/SKILL.md` |
+| `upstream/claude-for-legal/employment-legal/skills/worker-classification/SKILL.md` | `employment-legal/skills/worker-classification/SKILL.md` |
+| `upstream/claude-for-legal/privacy-legal/skills/dpa-review/SKILL.md` | `privacy-legal/skills/dpa-review/SKILL.md` |
+| `upstream/claude-for-legal/privacy-legal/skills/pia-generation/SKILL.md` | `privacy-legal/skills/pia-generation/SKILL.md` |
 | `upstream/knowledge-work-plugins/legal/LICENSE` | `legal/LICENSE` |
 | `upstream/knowledge-work-plugins/legal/skills/brief/SKILL.md` | `legal/skills/brief/SKILL.md` |
 
@@ -38,5 +50,15 @@ claude-for-legal은 요청된 SHA에 고정했다. knowledge-work-plugins는 요
 | `skills/research-memo/SKILL.md` | legal-clinic `research-start`, `memo`, knowledge-work-plugins `brief`의 topic brief |
 | `skills/verify-citations/SKILL.md` | 위 세 파일의 인용 확인 규칙. 원본에 같은 이름의 스킬은 없다 |
 | `skills/upcoming-changes/SKILL.md` | regulatory-legal `reg-feed-watcher`의 감시 목록을 걸러 보고하는 흐름 |
+| `skills/board-minutes/SKILL.md` | corporate-legal `board-minutes` |
+| `skills/written-consent/SKILL.md` | corporate-legal `written-consent` |
+| `skills/entity-compliance/SKILL.md` | corporate-legal `entity-compliance` |
+| `skills/contract-review/SKILL.md` | commercial-legal `review`, `saas-msa-review`, `vendor-agreement-review` |
+| `skills/nda-review/SKILL.md` | commercial-legal `nda-review` |
+| `skills/hiring-review/SKILL.md` | employment-legal `hiring-review` |
+| `skills/termination-review/SKILL.md` | employment-legal `termination-review` |
+| `skills/worker-classification/SKILL.md` | employment-legal `worker-classification` |
+| `skills/dpa-review/SKILL.md` | privacy-legal `dpa-review` |
+| `skills/pia-generation/SKILL.md` | privacy-legal `pia-generation` |
 
 바꾼 내용은 `ADAPTER.md`에 있다.
