@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "korean-legal",
+  "version": "0.1.0",
+  "description": "대한민국 법령, 판례, 행정규칙, 자치법규를 법제처 공개 자료에서 찾아 사내 법률 메모 초안을 쓰고, 초안에 적힌 조문과 판례 인용을 대조하고, 업무 프로필에 해당하는 시행 예정 개정을 확인한다. 모든 결과물은 변호사 검토용 초안이다. 원본: github.com/anthropics/claude-for-legal (Apache-2.0 © 2026 Anthropic PBC)",
+  "author": {
+    "name": "Anthropic PBC — 원작, Vescape — fork"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/vescape-ai/korean-legal-plugin",
+  "keywords": ["법률", "법령", "판례", "법제처", "korea", "legal"],
+  "extensions": {
+    "com.cursor.plugin": {
+      "displayName": "한국 법률 리서치 (Anthropic claude-for-legal fork)"
+    }
+  }
+}
