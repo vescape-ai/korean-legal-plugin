@@ -62,3 +62,11 @@ claude-for-legal은 요청된 SHA에 고정했다. knowledge-work-plugins는 요
 | `skills/pia-generation/SKILL.md` | privacy-legal `pia-generation` |
 
 바꾼 내용은 `ADAPTER.md`에 있다.
+
+## 주간 자동 갱신 (초안 PR)
+
+`.github/workflows/upstream-sync.yml`이 매주 월요일 09:22(KST)에, 그리고 수동 실행(`workflow_dispatch`)으로 원본(anthropics/claude-for-legal, anthropics/knowledge-work-plugins)을 확인합니다. 바뀌었으면 `upstream-sync/auto` 브랜치로 **초안 PR 하나**를 열거나 갱신하고, 가짜 키·목 데이터로 돌린 검증 결과를 PR 본문에 붙입니다. 자동으로 병합하지 않습니다.
+
+- 감지: 이 저장소가 `upstream/`에 가져온 파일만 원본 기본 브랜치 HEAD와 바이트 비교합니다(모노레포 전체 커밋이 아니라 가져온 파일의 변화). 기록된 SHA는 `upstream/claude-for-legal.SHA`, `upstream/knowledge-work-plugins.SHA`입니다. 어댑터(`skills/`)는 고치지 않으니 PR에서 사람이 맞춥니다.
+- 수동 실행에서 `force`를 켜면 변화가 없어도 검증만 돌립니다(PR은 변경이 있을 때만 생깁니다).
+- 기본 토큰(`GITHUB_TOKEN`)으로 만든 PR은 다른 워크플로를 깨우지 않아 검증을 같은 워크플로 안에서 돌립니다. 이 PR에서 CI까지 돌리려면 저장소 시크릿 `UPSTREAM_SYNC_TOKEN`(PAT)을 넣습니다.
