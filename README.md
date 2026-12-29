@@ -43,6 +43,27 @@ Cursor 또는 Grok Bot에서 이 GitHub 저장소를 플러그인으로 추가�
 
 설치한 뒤 에이전트를 새로 시작한다. 이미 켜져 있던 세션은 시작 시점의 플러그인을 유지한다.
 
+### Claude Code
+
+```text
+/plugin marketplace add vescape-ai/korean-legal-plugin
+/plugin install korean-legal@korean-legal-plugin
+```
+
+```bash
+claude plugin marketplace add vescape-ai/korean-legal-plugin
+claude plugin install korean-legal@korean-legal-plugin
+```
+
+### Codex CLI
+
+```bash
+codex plugin marketplace add vescape-ai/korean-legal-plugin
+codex plugin add korean-legal@korean-legal-plugin
+```
+
+Codex CLI 안에서 `/plugins`로 설치할 수도 있으며, 설치 후 새 세션을 시작한다. 루트 `mcp.json`(`streamable-http`, 인증 없음)이 그대로 동작해 스킬과 법제처 MCP 모두 추가 설정 없이 쓸 수 있다.
+
 ## 크레딧
 
 원작 Anthropic PBC, fork Vescape. Apache-2.0.
